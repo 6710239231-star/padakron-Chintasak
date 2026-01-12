@@ -1,0 +1,61 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #eaf9ff;
+}
+
+/* container ครอบเมนู + ภาพ */
+.container {
+  display: flex;
+  height: 100vh;  /* สูงเต็มหน้าจอ */
+  width: 100%;
+}
+
+/* เมนูซ้าย */
+.sidebar {
+  width: 260px;  /* กำหนดความกว้างของเมนู */
+  background: linear-gradient(180deg, #38bdf8, #7dd3fc, #fde68a);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.sidebar a {
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.85);
+  color: #075985;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,1);
+}
+
+.sidebar a.active {
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0,150,220,0.45), inset 0 0 0 3px #bae6fd;
+  color: #0c4a6e;
+}
+
+/* ภาพข้างๆ */
+.image-full {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;  /* จัดกลาง */
+  align-items: center;      /* จัดกลาง */
+  height: 100%;
+}
+
+.image-full img {
+  max-width: 100%;           /* ให้ภาพไม่เกินขนาด div */
+  height: auto;              /* รักษาสัดส่วนของภาพ */
+}
